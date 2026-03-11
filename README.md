@@ -26,7 +26,3 @@ Tras las pruebas experimentales, se determinó que la combinación del filtro **
 * **SMO:** 80.5% de precisión (tasa de acierto).
 * **Simple Logistic:** 76.5% de precisión.
 * **Majority Voting:** Se consolidó como la arquitectura de ensamblaje óptima al combinar tres clasificadores, logrando un equilibrio eficiente entre precisión y coste computacional.
-
-## Estructura del Repositorio
-* **/datasets:** Contiene los archivos .arff con las características extraídas de las imágenes.
-* **/docs:** Memorias técnicas detalladas de las dos fases del proyecto (modelos base y combinación de clasificadores).
